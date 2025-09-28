@@ -1,0 +1,73 @@
+body {
+   font-family: Tahoma, Geneva, sans-serif;
+   width: 50%;
+   margin: auto;
+   
+}
+/* main box with everything in it */
+.container {
+   background-color: LightGreen;
+   border-radius: 10px;
+   box-shadow: 6px 6px #73be73;
+}
+/* name */
+h1 {
+   text-align: center;
+   padding-top: 40px;
+   padding-bottom: 20px;
+   font-size: 40px;
+}
+#otheroption {
+   text-align: right;
+}
+/* main part */
+.middle-stuff {
+   width: 80%;
+   vertical-align: middle;
+   padding: 20px;
+   text-align: center;
+   border-radius: 10px;
+}
+#question {
+   background-color: LightSkyBlue;
+   margin: auto;
+   font-size: 50px;
+}
+ul {
+   text-align: center;
+   vertical-align: middle;
+   margin-left: 32px;
+   font-size: 25px;
+}
+li {
+   background-color: #ffffcc;
+   list-style-type: none;
+   margin: auto;
+   width: 107%;
+   border-radius: 10px;
+   margin-bottom: 10px;
+   height: 50px;
+   box-shadow: 0 4px #cccccc;
+   padding-top: 20px;
+   transition: all 0.3s linear;
+}
+/* Division button */
+#division {
+   vertical-align: middle;
+   padding: 20px 35px 20px 35px;
+   text-align: center;
+   border-radius: 10px;
+   margin-left: 41%;
+   margin-bottom: 20px;
+   font-size: 16px;
+   border: none;
+   background-color: LightBlue;
+   box-shadow: 0 4px #76bdd5;
+   font-weight: bold;
+}
+#division:active {
+   background-color: #ffffcc;
+   color: Black;
+   box-shadow: 0 4px #ffff33;
+   text-decoration: bold;
+}
